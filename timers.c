@@ -1,6 +1,6 @@
 /*
  * File:   timers.c
- * Author: alish
+ * Author: Alisha Shelke
  *
  * Created on 28 November, 2026, 9:49 PM
  */
