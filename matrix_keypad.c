@@ -1,6 +1,6 @@
 /*
  * File:   matrix_keypad.c
- * Author: ALisha Shelke 
+ * Author: Alisha Shelke 
  *
  * Created on 28 November, 2026, 9:47 PM
  */
