@@ -1,6 +1,6 @@
 /* 
  * File:   clcd.h
- * Author: alish
+ * Author: Alisha Shelke
  *
  * Created on 28 November, 2026, 9:46 PM
  */
