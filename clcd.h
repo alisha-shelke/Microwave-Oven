@@ -41,7 +41,7 @@ void clcd_putch(const char data, unsigned char addr);
 void clcd_print(const char *str, unsigned char addr);
 void clear_screen(void);
 
-#endif	/* CLCD_H */f
+#endif	/* CLCD_H */
 
 
 
